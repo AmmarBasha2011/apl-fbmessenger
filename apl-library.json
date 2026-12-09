@@ -1,20 +1,20 @@
 {
-  "name": "fbmessenger",
-  "package": "fbmessenger",
-  "version": "1.0.0",
-  "title": "مكتبة fbmessenger — مكتبة fbmessenger للغة APL للغة APL",
-  "description": "مكتبة fbmessenger للغة APL. كلمات عربية للغة APL تلف حزمة fbmessenger.",
-  "entry": "fbmessenger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fbmessenger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fbmessenger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fbmessenger"
+ "name": "fbmessenger",
+ "package": "fbmessenger",
+ "version": "1.0.0",
+ "title": "مكتبة fbmessenger للغة APL",
+ "description": "مكتبة fbmessenger للغة APL. كلمات عربية للغة APL تلف حزمة fbmessenger.",
+ "entry": "fbmessenger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fbmessenger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fbmessenger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fbmessenger"
 }
