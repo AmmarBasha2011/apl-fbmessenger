@@ -3,7 +3,7 @@
  "package": "fbmessenger",
  "version": "1.0.0",
  "title": "مكتبة fbmessenger للغة APL",
- "description": "مكتبة fbmessenger للغة APL. كلمات عربية للغة APL تلف حزمة fbmessenger.",
+ "description": "التعامل مع ماسنجر فيسبوك بأسماء عربية: النطاقات المسموحة وقائمة البدء.",
  "entry": "fbmessenger_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
